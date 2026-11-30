@@ -32,8 +32,8 @@ I build desktop applications and low-level tools, with a focus on clean interfac
 
 ### Currently
 
-- Building: *[current project]*
-- Learning: *[current topic]*
+- Building: *[Tuner]*
+- Learning: *[C++]*
 - Open to: collaborations, internships, and freelance work
 
 ### Beyond Code
