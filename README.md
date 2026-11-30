@@ -48,7 +48,7 @@ Photography, automotive engineering, and jazz.
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YouLikeJazzzzzz/YouLikeJazzzzzz/output/github-snake-dark.svg" alt="Contribution graph" />
+  <img src="https://raw.githubusercontent.com/YouLikeJazzzzzz/YouLikeJazzzzzz/output/github-snake-dark.svg?v=2" alt="Contribution graph" />
 </p>
 
 ### Contact
